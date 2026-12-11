@@ -1,6 +1,8 @@
 "use client";
 
 import Image from "next/image";
+import { Video, VideoPlayer, VideoSkin } from "@videojs/react/video";
+import "@videojs/react/video/skin.css";
 
 const ArrowUpRight = ({ className = "" }) => (
   <svg
@@ -133,6 +135,71 @@ export default function Hero({ onExploreClick }) {
             Data should be a source of collective power—not something taken from
             the people who create it.
           </p>
+        </div>
+      </section>
+
+      <section id="story" className="bg-[#e3613f] text-[#fffaf0]">
+        <div className="mx-auto max-w-[1440px] px-5 py-20 sm:px-8 lg:px-14 lg:py-28">
+          <div className="mb-10 grid gap-6 md:grid-cols-[0.75fr_1.25fr] md:items-end">
+            <div>
+              <p className="mb-3 text-xs font-bold uppercase tracking-[0.18em] text-[#f2ca56]">
+                A lived story
+              </p>
+              <h2 className="max-w-lg text-4xl leading-[1.02] tracking-[-0.035em] [font-family:'DM_Serif_Display',serif] sm:text-5xl lg:text-6xl">
+                When care data becomes training data.
+              </h2>
+            </div>
+            <p className="max-w-xl text-base leading-7 text-[#fffaf0]/85 md:justify-self-end sm:text-lg">
+              One woman shares what happened when deeply personal mental health
+              information was passed to a company and used to train AI—without
+              the agency, transparency, or shared benefit communities deserve.
+            </p>
+          </div>
+
+          <div className="relative">
+            <div className="absolute -right-5 -top-5 size-20 rounded-full bg-[#f2ca56] sm:-right-7 sm:-top-7 sm:size-28" />
+            <div className="absolute -bottom-6 -left-6 hidden size-28 rounded-full border-[20px] border-[#97c9aa] sm:block" />
+            <div className="relative overflow-hidden rounded-[1.75rem] border border-white/25 bg-[#102e27] shadow-2xl shadow-[#7f2e1d]/30 sm:rounded-[2.5rem]">
+              <VideoPlayer>
+                <VideoSkin
+                  className="mx-auto rounded-[inherit] border-[inherit] shadow-2xl shadow-[#7f2e1d]/30  sm:w-full"
+                  style={{
+                    aspectRatio: "16 / 9",
+                    "--media-accent-color": "#f2ca56",
+                    "--media-accent-text-color": "#173f34",
+                    "--media-border-radius": "1.25rem",
+                    "--media-controls-before-start": "visible",
+                  }}
+                >
+                  <Video
+                    src="https://res.cloudinary.com/eh6oa7ew/video/upload/v1796996435/awadata-commons.mp4"
+                    playsInline
+                    preload="metadata"
+                    aria-label="A lived-experience story about mental health data being used to train AI"
+                    fallback={
+                      <>
+                        Your browser does not support embedded video. You can{" "}
+                        <a
+                          className="underline"
+                          href="https://res.cloudinary.com/eh6oa7ew/video/upload/v1796996435/awadata-commons.mp4"
+                        >
+                          watch it directly
+                        </a>
+                        .
+                      </>
+                    }
+                  />
+                </VideoSkin>
+              </VideoPlayer>
+            </div>
+          </div>
+
+          <div className="mt-6 flex flex-col gap-2 text-sm text-[#fffaf0]/80 sm:flex-row sm:items-center sm:justify-between">
+            <p>
+              Real experiences show why consent must continue beyond collection.
+            </p>
+            <p className="font-bold text-[#f2ca56]">Duration shown in player</p>
+          </div>
         </div>
       </section>
 

@@ -85,6 +85,12 @@ export default function Navbar() {
           >
             Why it matters
           </a>
+          {/* <a
+            className="relative px-3.5 py-2 rounded-xl transition-colors duration-150 hover:bg-[#172c26]/5 after:absolute after:bottom-1 after:left-3.5 after:right-3.5 after:h-0.5 after:origin-right after:scale-x-0 after:bg-[#e3613f] after:transition-transform after:duration-200 hover:after:origin-left hover:after:scale-x-100 motion-reduce:after:transition-none"
+            href="#story"
+          >
+            A lived story
+          </a> */}
           <a
             className="relative px-3.5 py-2 rounded-xl transition-colors duration-150 hover:bg-[#172c26]/5 after:absolute after:bottom-1 after:left-3.5 after:right-3.5 after:h-0.5 after:origin-right after:scale-x-0 after:bg-[#e3613f] after:transition-transform after:duration-200 hover:after:origin-left hover:after:scale-x-100 motion-reduce:after:transition-none"
             href="#principles"
@@ -159,6 +165,13 @@ export default function Navbar() {
                   onClick={closeMenu}
                 >
                   Why it matters
+                </a>
+                <a
+                  className="rounded-xl px-4 py-3 hover:bg-[#172c26]/5 transition"
+                  href="#story"
+                  onClick={closeMenu}
+                >
+                  A lived story
                 </a>
                 <a
                   className="rounded-xl px-4 py-3 hover:bg-[#172c26]/5 transition"

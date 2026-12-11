@@ -54,6 +54,28 @@ export default function RootLayout({ children }) {
               <p className="text-[10px] text-[#4b625b]/70 pt-2">
                 &copy; 2026 AwaData Commons. Synthetic demonstration proof of concept.
               </p>
+              <p className="text-[11px] text-[#4b625b]">
+                Developed by <span className="font-bold text-[#172c26]">Taiwo Olugbenga</span>, Software Engineer behind the Awadata Project.
+              </p>
+              <div className="flex flex-wrap items-center justify-center gap-3 text-[11px]">
+                <a
+                  href="https://github.com/oluibk2020/awadata-frontend"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-[#172c26] underline decoration-[#172c26]/30 underline-offset-4 transition-colors hover:text-[#e3613f]"
+                >
+                  Frontend on GitHub
+                </a>
+                <span aria-hidden="true" className="text-[#4b625b]/50">&bull;</span>
+                <a
+                  href="https://github.com/oluibk2020/awadata-api"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-[#172c26] underline decoration-[#172c26]/30 underline-offset-4 transition-colors hover:text-[#e3613f]"
+                >
+                  API on GitHub
+                </a>
+              </div>
             </div>
           </footer>
           <Toast />
